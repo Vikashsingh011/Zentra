@@ -15,7 +15,10 @@ const app = express();
 
 app.use(cors({
     origin: ['http://localhost:3000', // frontend
-        'http://localhost:3002'// dashboard
+        'http://localhost:3002',// dashboard
+        "https://zentra-lyart.vercel.app",
+        "https://zentra-git-main-vikashsingh011s-projects.vercel.app",
+        "https://zentra-cmhy3ee8f-vikashsingh011s-projects.vercel.app"
     ],
     credentials: true
 }));
